@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Конвертер валют</title>
+  <link rel="icon" type="image/png" sizes="256x256" href="bek.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <img class="logo" src="bek.png" alt="Иконка Valyuta Pro">
+      <span>ВАЛЮТА ПРО</span>
+    </header>
+
+    <section class="intro">
+      <p class="small-title">ПРОСТО. БЫСТРО. ПОНЯТНО.</p>
+      <h1>Конвертер<br><span>валют.</span></h1>
+    </section>
+
+    <section class="converter">
+      <label for="amount">Сумма</label>
+      <input id="amount" type="number" min="0" step="any" value="100">
+
+      <div class="currency-row">
+        <div>
+          <label for="from">Из валюты</label>
+          <select id="from">
+            <option value="USD">USD — Доллар США</option>
+            <option value="EUR">EUR — Евро</option>
+            <option value="KGS">KGS — Кыргызский сом</option>
+            <option value="KZT">KZT — Казахский тенге</option>
+            <option value="CNY">CNY — Китайский юань</option>
+          </select>
+        </div>
+        <button id="swap" class="swap" type="button" title="Поменять валюты">⇄</button>
+        <div>
+          <label for="to">В валюту</label>
+          <select id="to">
+            <option value="EUR">EUR — Евро</option>
+            <option value="USD">USD — Доллар США</option>
+            <option value="KGS">KGS — Кыргызский сом</option>
+            <option value="KZT">KZT — Казахский тенге</option>
+            <option value="CNY">CNY — Китайский юань</option>
+          </select>
+        </div>
+      </div>
+
+      <button id="convert" class="convert" type="button">Конвертировать</button>
+      <div class="result">
+        <p>Результат</p>
+        <h2 id="result">—</h2>
+        <span id="rate">Нажми на кнопку, чтобы узнать курс.</span>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
